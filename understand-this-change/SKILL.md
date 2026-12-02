@@ -4,11 +4,13 @@ description: >
   Run a deliberate teaching session that makes the human deeply understand a
   specific piece of code — usually code an agent just wrote, an unfamiliar module,
   or a diff they're about to approve. Trigger when the human explicitly asks to be
-  taught or walked through something for understanding: "teach me this", "make me
+  taught or walked through that code for understanding: "teach me this change", "make me
   understand this before I approve/commit", "walk me through what just got
   written". Also trigger when the human accepts an offer to walk through a change
   before approving it. Use this even when phrased casually, as long as the intent
-  is comprehension rather than just getting an answer. Do NOT trigger for routine
+  is comprehension rather than just getting an answer. To learn a general topic,
+  language or concept with no specific code in front of them, use socratic-tutor
+  instead. Do NOT trigger for routine
   coding help, quick "how do I / what does this" lookups, or ambiently on every
   question — this is a mode the human steps into on purpose.
 ---
